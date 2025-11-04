@@ -1,0 +1,31 @@
+{
+  "name": "automation-interview-setup",
+  "version": "1.0.0",
+  "description": "E2E automation testing setup for live coding interview",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "test:desktop": "playwright test --project=desktop-chrome",
+    "install:browsers": "playwright install",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "e2e",
+    "testing",
+    "interview"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=14.16.0"
+  }
+}
